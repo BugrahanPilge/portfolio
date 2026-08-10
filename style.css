@@ -848,3 +848,23 @@ nav ul li a:hover
     }
 
 }
+/* FINAL MOBILE FIX */
+@media (max-width: 600px) {
+
+    .hero-text {
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+        line-height: 1.15;
+        margin: 10px auto;
+        white-space: normal;
+        word-break: normal;
+        overflow-wrap: normal;
+        max-width: 100%;
+    }
+
+}
