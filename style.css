@@ -294,3 +294,557 @@ nav ul li a:hover
     grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
     gap:35px;
 }
+/* =========================
+   MOBILE RESPONSIVE DESIGN
+   ========================= */
+
+@media (max-width: 768px) {
+
+    /* Genel ayarlar */
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* NAVBAR */
+    nav {
+        padding: 18px 20px;
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 0;
+        margin: 0;
+    }
+
+    nav ul li {
+        margin: 0;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    /* HERO */
+    .hero {
+    min-height: auto;
+    padding: 110px 20px 50px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 28px;
+}
+
+    .hero-text {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+        line-height: 1.2;
+        word-break: normal;
+    }
+
+    .hero-text h2 {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    .hero-text h3 {
+        font-size: 16px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+        line-height: 1.7;
+        max-width: 100%;
+    }
+
+    /* HERO BUTONLARI */
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .buttons a {
+        width: 100%;
+        max-width: 260px;
+        text-align: center;
+    }
+
+    /* PROFİL FOTOĞRAFI */
+    .hero-image {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 220px;
+        max-width: 80vw;
+        object-fit: cover;
+    }
+
+    /* ABOUT */
+    .about {
+        padding: 70px 20px;
+        text-align: center;
+    }
+
+    .about p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    /* PROJECTS */
+    .projects {
+        padding: 70px 20px;
+    }
+
+    .projects h2 {
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .project-card {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .project-card h3 {
+        font-size: 20px;
+    }
+
+    .project-card p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* PROJECT TAGS */
+    .project-tags {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    /* PROJECT BUTTONS */
+    .project-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .project-buttons a {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* SKILLS */
+    #skills {
+        padding: 70px 20px;
+        text-align: center;
+    }
+
+    /* CONTACT */
+    #contact {
+        padding: 70px 20px;
+        text-align: center;
+    }
+
+}
+
+
+/* KÜÇÜK TELEFONLAR */
+@media (max-width: 480px) {
+
+    nav {
+        padding: 15px;
+    }
+
+    nav ul {
+        gap: 8px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 60px 15px 50px;
+    }
+
+    .hero-text h1 {
+        font-size: 27px;
+    }
+
+    .hero-text h2 {
+        font-size: 18px;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .about,
+    .projects,
+    #skills,
+    #contact {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .project-card {
+        padding: 22px 17px;
+    }
+}
+/* ===== MOBILE SKILLS & CONTACT ===== */
+
+@media (max-width: 600px) {
+
+    /* Skills */
+    .skills {
+        padding: 50px 20px;
+    }
+
+    .skills h2 {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        width: 100%;
+    }
+
+    .skills-grid span {
+        text-align: center;
+        padding: 14px 8px;
+        font-size: 14px;
+    }
+
+    /* Contact */
+    .contact {
+        padding: 50px 20px;
+    }
+
+    .contact h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .contact p {
+        font-size: 14px;
+        line-height: 1.6;
+        max-width: 320px;
+        margin: 0 auto 25px;
+    }
+
+    .contact-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .contact-links a {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+/* =========================
+   MODERN HERO & ABOUT
+   ========================= */
+
+@media (max-width: 600px) {
+
+    /* HERO */
+    .hero {
+        min-height: auto;
+        padding: 45px 20px 65px;
+        gap: 35px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h3 {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .hero-text h1 {
+        font-size: 31px;
+        line-height: 1.1;
+        margin: 0 0 14px;
+    }
+
+    .hero-text h2 {
+        font-size: 18px;
+        margin-bottom: 16px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+        line-height: 1.7;
+        max-width: 330px;
+        margin: 0 auto;
+    }
+
+    /* HERO BUTTONS */
+    .buttons {
+        margin-top: 25px;
+        gap: 12px;
+    }
+
+    .buttons a {
+        width: 85%;
+        max-width: 300px;
+        padding: 13px 20px;
+        box-sizing: border-box;
+    }
+
+    /* PROFILE IMAGE */
+    .hero-image {
+        width: 100%;
+        margin-top: 5px;
+    }
+
+    .hero-image img {
+        width: 210px;
+        height: 210px;
+    }
+
+
+    /* =========================
+       ABOUT
+       ========================= */
+
+    .about {
+        padding: 65px 20px;
+        text-align: center;
+    }
+
+    .about h2 {
+        font-size: 32px;
+        margin-bottom: 25px;
+    }
+
+    .about p {
+        max-width: 330px;
+        margin: 0 auto;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+}
+/* =========================
+   MOBILE RESPONSIVE
+   ========================= */
+
+@media (max-width: 600px) {
+
+    /* Genel */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* NAVBAR */
+    nav {
+        padding: 18px 15px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav .logo {
+        font-size: 28px;
+        margin-bottom: 2px;
+    }
+
+    nav ul {
+        gap: 14px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+
+    /* HERO */
+    .hero {
+        min-height: auto;
+        padding: 55px 20px 65px;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h3 {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .hero-text h1 {
+        font-size: 34px;
+        line-height: 1.05;
+        margin: 10px 0;
+        word-break: normal;
+    }
+
+    .hero-text h2 {
+        font-size: 20px;
+        line-height: 1.3;
+        margin: 15px 0;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+        line-height: 1.7;
+        margin: 15px auto 25px;
+        max-width: 330px;
+    }
+
+
+    /* HERO BUTTONS */
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        width: 100%;
+        max-width: 330px;
+        margin: 0 auto;
+    }
+
+    .buttons a {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 13px 20px;
+    }
+
+
+    /* PROFILE IMAGE */
+    .hero-image {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 5px;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 220px;
+        object-fit: cover;
+    }
+
+
+    /* ABOUT */
+    .about {
+        padding: 65px 22px;
+        text-align: center;
+    }
+
+    .about h2 {
+        font-size: 34px;
+        margin-bottom: 25px;
+    }
+
+    .about p {
+        font-size: 15px;
+        line-height: 1.8;
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+
+    /* PROJECTS */
+    .projects {
+        padding: 65px 20px;
+    }
+
+    .projects h2 {
+        font-size: 34px;
+        margin-bottom: 30px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project-card {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 22px;
+    }
+
+
+    /* SKILLS */
+    .skills {
+        padding: 65px 20px;
+    }
+
+    .skills h2 {
+        font-size: 34px;
+        margin-bottom: 30px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+
+    /* CONTACT */
+    .contact {
+        padding: 65px 20px;
+        text-align: center;
+    }
+
+    .contact h2 {
+        font-size: 34px;
+        margin-bottom: 25px;
+    }
+
+    .contact p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .contact-links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+}
